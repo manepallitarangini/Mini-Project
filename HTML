@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ember & Oak — Wood-Fired Kitchen</title>
+    <link rel="stylesheet" href="mini.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="header">
+        <div class="logo-container">
+            <div class="logo-circle">E&O</div>
+            <div class="logo-text">
+                <span class="brand-name">Ember & <br>Oak</span>
+                <span class="brand-subtitle">WOOD-FIRED KITCHEN</span>
+            </div>
+        </div>
+        <nav class="nav-links">
+            <a href="#home">HOME</a>
+            <a href="#about">ABOUT</a>
+            <a href="#menu">MENU</a>
+            <a href="#specials">SPECIALS</a>
+            <a href="#gallery">GALLERY</a>
+            <a href="#contact">CONTACT</a>
+            <a href="#reserve" class="reserve-btn">RESERVE A TABLE</a>
+        </nav>
+    </header>
+
+    <!-- Hero / About Section -->
+    <section id="home" class="hero">
+        <span class="section-eyebrow">WOOD-FIRED SINCE 1998</span>
+        <h1>Come Sit by the Fire</h1>
+        <p>Honest food, cooked the slow way, in the heart of Old Town. Walk-ins welcome at the bar, or reserve a table below.</p>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu-section">
+        <!-- Drinks Category -->
+        <div class="menu-category">
+            <h2>Drinks</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1510812431401-41d2bd2722f3?auto=format&fit=crop&w=600&q=80" alt="House Wine Selection">
+                    <div class="menu-card-content">
+                        <div class="menu-title-row">
+                            <h3>House Wine Selection</h3>
+                            <span class="price">$8+</span>
+                        </div>
+                        <p>Rotating local reds, whites and rosés by the glass or bottle.</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1514362545857-3bc16c4c7d1b?auto=format&fit=crop&w=600&q=80" alt="Ember Spritz">
+                    <div class="menu-card-content">
+                        <div class="menu-title-row">
+                            <h3>Ember Spritz</h3>
+                            <span class="price">$9</span>
+                        </div>
+                        <p>Blood orange, smoked honey, sparkling wine, charred rosemary.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Desserts & Zero-Proof Category -->
+        <div id="specials" class="menu-category" style="margin-top: 60px;">
+            <h2>Desserts & Zero-Proof</h2>
+            <div class="menu-grid">
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1571877227200-a0d98ea607e9?auto=format&fit=crop&w=600&q=80" alt="Smoked Tiramisu">
+                    <div class="menu-card-content">
+                        <div class="menu-title-row">
+                            <h3>Smoked Tiramisu</h3>
+                            <span class="price">$10</span>
+                        </div>
+                        <p>Oak-smoked mascarpone, espresso-soaked sponge, dark cocoa.</p>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=600&q=80" alt="Zero-Proof Sours">
+                    <div class="menu-card-content">
+                        <div class="menu-title-row">
+                            <h3>Zero-Proof Sours</h3>
+                            <span class="price">$6</span>
+                        </div>
+                        <p>House-made shrubs, cold-pressed juices and botanical sodas.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <span class="section-eyebrow">GALLERY</span>
+        <h2>A Night at Ember & Oak</h2>
+        <p class="section-subtitle">Fire, food and the people around it.</p>
+
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80" alt="Open fire cooking">
+            <img src="https://images.unsplash.com/photo-1544148103-0773bf10d330?auto=format&fit=crop&w=600&q=80" alt="Plated dish on marble">
+            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=600&q=80" alt="Restaurant wooden booths">
+            <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=600&q=80" alt="Chef plating seafood">
+            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=600&q=80" alt="Main dining room">
+            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Table spread with wine">
+        </div>
+    </section>
+
+    <!-- Contact & Location Card Section -->
+    <section id="about" class="contact-card-section">
+        <span class="section-eyebrow">CONTACT & RESERVATIONS</span>
+        <h2>Visit Us</h2>
+        <p class="section-subtitle">Walk-ins welcome at the bar. For tables of two or more, send us a request below.</p>
+
+        <div class="info-card">
+            <div class="info-block">
+                <h4>ADDRESS</h4>
+                <p>14 Cedar Lane, Old Town<br>Riverside, RT 4021</p>
+            </div>
+            <div class="info-block">
+                <h4>PHONE</h4>
+                <p>+1 (555) 012-3456</p>
+            </div>
+            <div class="info-block">
+                <h4>EMAIL</h4>
+                <p>hello@emberandoak.com</p>
+            </div>
+            <div class="info-block">
+                <h4>OPENING HOURS</h4>
+                <div class="hours-row">
+                    <span>Tuesday – Thursday</span>
+                    <span>12:00 – 22:00</span>
+                </div>
+                <div class="hours-row">
+                    <span>Friday – Sunday</span>
+                    <span>12:00 – 23:00</span>
+                </div>
+                <div class="hours-row closed">
+                    <span>Monday</span>
+                    <span>Closed</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservation Form Section -->
+    <section id="reserve" class="reservation-section">
+        <div class="reservation-container">
+            <h2>Reserve a Table</h2>
+            <p class="reservation-sub">Tell us when, and we’ll confirm by phone within a few hours.</p>
+
+            <form class="reservation-form">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>FULL NAME</label>
+                        <input type="text" placeholder="Jane Doe" required>
+                    </div>
+                    <div class="form-group">
+                        <label>PHONE</label>
+                        <input type="tel" placeholder="+1 555 000 0000" required>
+                    </div>
+                </div>
+
+                <div class="form-row triplet">
+                    <div class="form-group">
+                        <label>DATE</label>
+                        <input type="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label>TIME</label>
+                        <input type="time" required>
+                    </div>
+                    <div class="form-group">
+                        <label>GUESTS</label>
+                        <select required>
+                            <option value="">Select</option>
+                            <option value="1">1 Person</option>
+                            <option value="2">2 People</option>
+                            <option value="3">3 People</option>
+                            <option value="4+">4+ People</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group full-width">
+                    <label>SPECIAL REQUESTS <span class="optional">(optional)</span></label>
+                    <textarea placeholder="Allergies, occasions, seating preference..."></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">SEND RESERVATION REQUEST</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="footer-grid">
+            <div class="footer-col brand-col">
+                <div class="logo-container">
+                    <div class="logo-circle">E&O</div>
+                    <div class="logo-text">
+                        <span class="brand-name">Ember & <br>Oak</span>
+                        <span class="brand-subtitle">WOOD-FIRED KITCHEN</span>
+                    </div>
+                </div>
+                <p class="footer-bio">Honest food, cooked the slow way, in the heart of Old Town since 1998.</p>
+            </div>
+            
+            <div class="footer-col">
+                <h4>VISIT</h4>
+                <p>14 Cedar Lane, Old Town<br>Riverside, RT 4021</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>HOURS</h4>
+                <p>Tue — Sun · 12:00 — 23:00</p>
+                <p class="closed-day">Closed Mondays</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>CONTACT</h4>
+                <p>+1 (555) 012-3456</p>
+                <p>hello@emberandoak.com</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Ember & Oak. Crafted with fire and patience.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
